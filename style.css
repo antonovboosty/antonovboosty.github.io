@@ -292,22 +292,40 @@ h2 {
   font-size: 0.9rem;
 }
 
-/* ---------------- АНИМАЦИЯ ПОЯВЛЕНИЯ ---------------- */
+/* ---------------- АНИМАЦИЯ ПОЯВЛЕНИЯ ----------------
+   Скрываем секции только если JS включён (класс .js на <html>),
+   иначе без JS весь контент остался бы невидимым */
 
-.section, .hero-inner { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
-.section.visible, .hero-inner.visible { opacity: 1; transform: none; }
+.js .section, .js .hero-inner { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.js .section.visible, .js .hero-inner.visible { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .section, .hero-inner { opacity: 1; transform: none; transition: none; }
+  .js .section, .js .hero-inner { opacity: 1; transform: none; transition: none; }
 }
 
 /* ---------------- АДАПТИВ ---------------- */
 
 @media (max-width: 720px) {
-  .site-nav { display: none; }              /* навигация скрывается, остаётся кнопка */
-  .header-inner { justify-content: space-between; gap: 14px; }
+  /* шапка становится двухстрочной: бренд + кнопка, под ними — навигация */
+  section[id] { scroll-margin-top: 124px; }
+
+  .header-inner {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px 14px;
+    padding: 12px 0 10px;
+  }
   .brand { font-size: 0.98rem; }
+
+  .site-nav {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+  .site-nav a { font-size: 0.9rem; }
 
   .hero { padding: 72px 0 60px; }
 

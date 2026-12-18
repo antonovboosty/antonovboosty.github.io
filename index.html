@@ -6,7 +6,7 @@
 
   <!-- ============================================================
        SEO: ОСНОВНОЕ
-       Если адрес сайта изменится — замените antonov-boosti.github.io
+       Если адрес сайта изменится — замените antonovboosty.github.io
        на свой домен ВО ВСЕХ местах ниже (canonical, og:url, JSON-LD)
        и в файлах robots.txt и sitemap.xml
        ============================================================ -->
@@ -21,7 +21,7 @@
   <meta name="keywords" content="алексей антонов, антонов бусти, алексей антонов бусти, алексей антонов boosty, антонов boosty, antonov boosty, antonovbusti, алексей антонов телеграм, антонов бусти телеграм">
 
   <!-- Канонический адрес — защищает от дублей -->
-  <link rel="canonical" href="https://antonov-boosti.github.io/">
+  <link rel="canonical" href="https://antonovboosty.github.io/">
 
   <!-- Индексация: разрешаем всё, крупная превью-картинка в выдаче -->
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -29,14 +29,8 @@
   <!-- Автор -->
   <meta name="author" content="Алексей Антонов">
 
-  <!-- ============================================================
-       ВЕРИФИКАЦИЯ В ВЕБМАСТЕРАХ
-       После регистрации сайта вставьте сюда свои коды:
-         Яндекс Вебмастер: https://webmaster.yandex.ru
-         Google Search Console: https://search.google.com/search-console
-       ============================================================ -->
-  <!-- <meta name="yandex-verification" content="ВАШ_КОД_ЯНДЕКС"> -->
-  <!-- <meta name="google-site-verification" content="ВАШ_КОД_GOOGLE"> -->
+  <!-- Верификация в поисковиках выполнена файлами
+       google2769efb6b715ad79.html и yandex_3b324ee5796be818.html в корне сайта -->
 
   <!-- ============================================================
        OPEN GRAPH — превью сайта в Telegram, VK, WhatsApp и т.д.
@@ -46,8 +40,8 @@
   <meta property="og:site_name" content="Алексей Антонов — Антонов Бусти">
   <meta property="og:title" content="Алексей Антонов — Boosty (Бусти): официальная страница">
   <meta property="og:description" content="Официальный сайт Алексея Антонова (Антонов Бусти / Antonov Boosty). Telegram-канал @antonovbusti — все анонсы и контент.">
-  <meta property="og:url" content="https://antonov-boosti.github.io/">
-  <meta property="og:image" content="https://antonov-boosti.github.io/og-image.png">
+  <meta property="og:url" content="https://antonovboosty.github.io/">
+  <meta property="og:image" content="https://antonovboosty.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Алексей Антонов — Антонов Бусти. Официальная страница">
@@ -56,12 +50,15 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Алексей Антонов — Boosty (Бусти): официальная страница">
   <meta name="twitter:description" content="Официальный сайт Алексея Антонова (Антонов Бусти / Antonov Boosty). Telegram-канал @antonovbusti.">
-  <meta name="twitter:image" content="https://antonov-boosti.github.io/og-image.png">
+  <meta name="twitter:image" content="https://antonovboosty.github.io/og-image.png">
+  <meta name="twitter:image:alt" content="Алексей Антонов — Антонов Бусти. Официальная страница">
 
-  <!-- Иконки -->
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- Иконки и manifest -->
+  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
 
   <!-- Тема браузера на телефоне -->
   <meta name="theme-color" content="#100e16">
@@ -72,6 +69,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="style.css">
 
   <!-- ============================================================
@@ -85,7 +83,7 @@
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://antonov-boosti.github.io/#person",
+        "@id": "https://antonovboosty.github.io/#person",
         "name": "Алексей Антонов",
         "alternateName": [
           "Alexey Antonov",
@@ -94,7 +92,7 @@
           "Антонов Бусти Boosty",
           "antonovbusti"
         ],
-        "url": "https://antonov-boosti.github.io/",
+        "url": "https://antonovboosty.github.io/",
         "description": "Автор Telegram-канала @antonovbusti. Официальная личная страница.",
         "sameAs": [
           "https://t.me/antonovbusti"
@@ -102,11 +100,11 @@
       },
       {
         "@type": "WebSite",
-        "@id": "https://antonov-boosti.github.io/#website",
-        "url": "https://antonov-boosti.github.io/",
+        "@id": "https://antonovboosty.github.io/#website",
+        "url": "https://antonovboosty.github.io/",
         "name": "Алексей Антонов — Антонов Бусти",
         "inLanguage": "ru-RU",
-        "about": { "@id": "https://antonov-boosti.github.io/#person" }
+        "about": { "@id": "https://antonovboosty.github.io/#person" }
       },
       {
         "@type": "FAQPage",
@@ -124,7 +122,7 @@
             "name": "Где официальная страница и Telegram Алексея Антонова?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Единственные официальные ресурсы Алексея Антонова (Антонова Бусти): этот сайт antonov-boosti.github.io и Telegram-канал t.me/antonovbusti. Другие сайты и каналы, выдающие себя за официальные, к автору отношения не имеют."
+              "text": "Единственные официальные ресурсы Алексея Антонова (Антонова Бусти): этот сайт antonovboosty.github.io и Telegram-канал t.me/antonovbusti. Другие сайты и каналы, выдающие себя за официальные, к автору отношения не имеют."
             }
           },
           {
@@ -200,10 +198,7 @@
       </div>
     </section>
 
-    <!-- ================= ОБО МНЕ =================
-         TODO: отредактируйте тексты под себя —
-         именно здесь поисковики ищут слова «Алексей Антонов»,
-         «Антонов Бусти», «Boosty» и т.д. -->
+    <!-- ================= ОБО МНЕ ================= -->
     <section class="section" id="about">
       <div class="container">
         <h2>Обо мне — Алексей Антонов (Антонов Бусти)</h2>
@@ -219,9 +214,6 @@
             Здесь я собираю всё, что связано с моим личным брендом: кто я, чем занимаюсь и где
             меня искать в интернете. Новый контент и анонсы всегда выходят в первую очередь
             в моём Telegram-канале — подписывайтесь, чтобы ничего не пропустить.
-          </p>
-          <p>
-            
           </p>
         </div>
       </div>
@@ -283,7 +275,10 @@
     // Плавное появление секций при прокрутке
     (function () {
       var els = document.querySelectorAll('.section, .hero-inner');
-      if (!('IntersectionObserver' in window)) return;
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(function (el) { el.classList.add('visible'); });
+        return;
+      }
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
           if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
